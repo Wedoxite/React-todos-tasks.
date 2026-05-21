@@ -1,0 +1,17 @@
+.overdue-container{
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    border: 1px solid gray;
+    width: 50%;
+    padding: 2rem;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+.content{
+    border: 0.5px solid rgba(179, 174, 174, 0.726);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    width: 85%;
+    margin: auto;
+}

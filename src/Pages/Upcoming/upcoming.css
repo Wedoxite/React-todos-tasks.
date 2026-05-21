@@ -1,0 +1,26 @@
+    /* .upcoming-container{
+        max-width: 1024px;
+        margin: auto;
+        margin-top: 2rem;
+        margin-left: 20rem;
+        border-radius: .8rem;
+        margin-top: 3rem;
+    } */
+    .title{
+       padding-top : 4rem;
+    }
+.title {
+    margin-bottom: 3rem;
+}
+ .content{
+    border: 0.5px solid rgba(179, 174, 174, 0.726);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    width: 90%;
+    margin: auto;
+}
+
+.bd{
+    cursor: pointer;
+}

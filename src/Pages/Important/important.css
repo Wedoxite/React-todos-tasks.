@@ -1,0 +1,46 @@
+/* 
+.important-container{
+    max-width: 1024px;
+    margin: auto;
+    margin-top: 2rem;
+    margin-left: 20rem;
+    border-radius: .8rem;
+    margin-top: 9rem;
+} */
+.title {
+    margin-bottom: 3rem;
+}
+.imp-wrapper p .content-imp{
+    border: 0.5px solid rgba(179, 174, 174, 0.726);
+    border-radius: 8px;
+    width:90%;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+.important-container{
+   padding-top: 4rem;
+}
+.inprogress{
+    color: green;
+}
+.completed{
+    color: red;
+}
+.bd{
+    cursor: pointer;
+}
+    @media(max-width:560px){
+        ..imp-wrapper p .content{
+        margin-top: 1rem;
+        padding: 1rem;
+        max-width: 85%;
+        background-color:red;
+    }
+    .imp-wrapper p{
+      font-size: 1.5rem;
+    }
+    .important-container h1{
+      padding-top: 3rem;
+      font-size: 3.8rem;
+    }
+    }

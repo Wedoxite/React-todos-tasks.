@@ -1,0 +1,233 @@
+/* .welcome-container{
+    max-width: 1024px;
+    margin: auto;
+    margin-top: 2rem;
+    margin-left: 20rem;
+    border-radius: .8rem;
+    margin-top: 1rem;
+} */
+
+.content-content{
+    padding-top: 4rem;
+    margin-left: 3rem;
+    color: rgb(39, 37, 37);
+}
+.content-content h1{
+   font-size: 4.2rem;
+   font-weight: 500;
+}
+.content-content p{
+   font-size: 2rem;
+   font-weight: 400;
+   padding-top: 0;
+}
+.main-container{
+    margin-bottom: 2rem;
+}
+.list-container{
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    margin-left: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    -ms-overflow-style: none;
+}
+.scale{
+    transition: all .3s;
+}
+.scale:hover{
+   transform: scale(1.05);
+}
+.card-container{
+    background-color: white;
+    border: 0.5px solid rgba(177, 177, 177, 0.452);
+    padding: 1rem 1.7rem;
+    height: 100px;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+.card-container p{
+    color:  rgb(39, 37, 37);
+    font-size: 1.8rem;
+    font-weight: 500;
+    opacity: .7;
+}
+.card-container h3{
+    color:  rgb(39, 37, 37);
+    font-size: 2rem;
+    font-weight: bold;
+}
+.card-container h4{
+    color:  rgb(105, 105, 105);
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.icon-t{
+    background-color: rgb(146, 196, 236);
+    border-radius: 100%;
+    padding: .6rem .6rem;
+}
+.icon-c{
+    background-color: rgb(157, 241, 157);
+    border-radius: 100%;
+    padding: .6rem .6rem;
+}
+.icon-i{
+    background-color: rgb(240, 202, 166);
+    border-radius: 100%;
+    padding: .6rem .6rem;
+}
+.icon-o{
+    background-color: rgb(247, 164, 150);
+    border-radius: 100%;
+    padding: .6rem .6rem;
+}
+.input-wrapper{
+    width: 94%;
+}
+.wrapper-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    border: .5px solid rgba(202, 197, 197, 0.808);
+    border-radius: 8px;
+    padding: 2rem;
+    max-width: 90%;
+    margin-right: 2rem;
+}
+.wrapper-container p{
+ font-size: 2rem;
+}
+.min-all-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1rem;
+    padding-top: 2rem;
+    max-width: 90%;
+    margin: auto;
+}
+.mt{
+    margin-top: 2rem;
+}
+.category{
+    font-size: .5rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    padding: .3rem;
+    text-align: center;
+}
+.search-container-sm{
+    display:none
+}
+@media (max-width:830px) {
+    .card-container{
+    background-color: white;
+    border: 0.5px solid rgba(177, 177, 177, 0.452);
+    padding: 1rem 1.7rem;
+    height: 100px;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+.list-container{
+   overflow: hidden;
+   overflow-x: scroll;
+}
+}
+@media(max-width:560px){
+    .min-all-container{
+    margin-top: 1rem;
+    padding-top: 2rem;
+    max-width: 10%;
+    margin: auto;
+}
+.content-content h1{
+   font-size: 4rem;
+   font-weight: 600;
+   line-height: 1;
+   letter-spacing: -2px;
+   margin-bottom: 1rem;
+   padding-top: 0;
+}
+.search-container-sm{
+    display:block;
+    max-width:90%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: .5px solid rgba(202, 197, 197, 0.808);
+}
+.input-wrapper-nav-sm input{
+    font-size: 2rem;
+    padding: .6rem;
+    outline: none;
+}
+.search-sm{
+    font-size:2rem;
+    margin-right:1.5rem
+}
+.wrapper-container{
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    padding: 1rem;
+    max-width: 100%;
+    margin-right: 1rem;
+}
+.wrapper-container p{
+ font-size: 1.5rem;
+}
+.icon{
+    margin-left:2rem;
+    font-size:3rem;
+}
+}
+@media (max-width:430px) {
+    .card-container{
+    background-color: white;
+    border: 0.5px solid rgba(177, 177, 177, 0.452);
+    padding: 1rem 1.7rem;
+    height: 50%;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+.list-container{
+   overflow: hidden;
+   overflow-x: scroll;
+   display: flex;
+   gap: 5px;
+}
+.content-content{
+    padding-top: 4rem;
+    margin-left: 3rem;
+    color: rgb(39, 37, 37);
+}
+.content-content h1{
+   font-size: 4rem;
+   font-weight: 600;
+   line-height: 1;
+   letter-spacing: -2px;
+   margin-bottom: 1rem;
+   padding-top: 0;
+}
+.content-content p{
+   font-size: 1.5rem;
+   font-weight: 300;
+}
+.min-all-container{
+    margin-bottom: 1rem;
+    max-width: 90%;
+    margin: auto;
+}
+
+}
+
+.loading{
+    margin-top: 3rem;
+}
+

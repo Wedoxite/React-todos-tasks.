@@ -1,0 +1,175 @@
+
+.navbar-container{
+    height: 6.7rem;
+    max-width: 118.5rem;
+    margin-right: 0;
+    margin-left: auto;
+    box-shadow: 1px 0px 1px gray ;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+.navbar-container .search-input{
+    margin-left: 20rem;
+}
+.navbar-container .search-input input{
+    border: 1px solid rgba(128, 128, 128, 0.377);
+    outline: none;
+    padding-left: 5rem;
+    font-size: 1.8rem;
+    width: 100%;
+    border-radius: .8rem;
+    position: relative;
+    opacity: .5;
+}
+.search{
+    margin-left: 2rem;
+    position: absolute;
+    top: 8;
+    left: 8;
+}
+.navbar-container .right-nav{
+    margin-right: 8rem;
+}
+.navbar-container .right-nav .dot{
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: rgb(0, 60, 255);
+    border-radius: 100%;
+    margin-top: -5px;
+    z-index: 1;
+    top: 7;
+    right: 7;
+}
+.navbar-container .right-nav .bell{
+    position: relative;
+    z-index: -1;
+}
+.navbar-container .right-nav button{
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    border-radius: .8rem;
+    border: none;
+}
+.input-wrapper-nav{
+    position: relative;
+}
+.input-wrapper-nav button{
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    color: rgb(255, 0, 0);
+    background-color: rgba(187, 181, 181, 0.479);
+    cursor: pointer;
+    padding: 0 .3rem;
+    border-radius: 10px;
+}
+.bell{
+    font-size: 25px;
+}
+ .theme{
+    font-size: 25px;
+}
+.right-nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+.right-nav span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: .6rem 1.2rem;
+    cursor: pointer;
+}
+.profile{
+    background-color: rgb(87, 166, 231);
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: .6rem;
+    margin-left: 3rem;
+    font-size: 30px;
+}
+@media (max-width : 830px) {
+    .search-input{
+        margin-right: 5rem;
+    }
+    .log {
+    margin-left: 3rem;
+    display: block;
+    font-size: 3rem;
+    font-weight: 600;
+    color: rgb(46, 143, 235);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+}
+
+@media (max-width:560px) {
+    
+
+.search-input{
+    display: none;
+}
+ .navbar-container{
+    justify-content: space-between;
+    gap: 20;
+    margin-right: 1rem;
+    position: sticky;
+    top: 0;
+    max-width: 100%;
+    margin: auto;
+    background-color: white;
+    z-index: 111111111;
+}
+ .log {
+    margin-left: 3rem;
+    font-size: 2rem;
+    font-weight: 600;
+    color: rgb(46, 143, 235);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+.bell{
+    font-size: 20px;
+}
+.theme{
+    font-size: 20px;
+}
+.right-nav{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-left: 6rem;
+}
+
+.right-nav span{
+    box-shadow: 0px 0px 1px gray;
+    padding: 3px 6px;
+    font-weight: 500;
+}
+.svg{
+    margin-left: 20px;
+}
+.dashBoard{
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.dashBoard-log{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 3rem;
+    align-items: center;
+    margin-left: 0;
+}
+.profile{
+    margin-left: .2rem;
+    font-size: 30px;
+}
+}

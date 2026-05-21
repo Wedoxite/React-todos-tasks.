@@ -1,0 +1,79 @@
+.project-container{
+    /* max-width: 1024px;
+    margin: auto;
+    margin-left: 20rem;
+    margin-right: 10rem;
+    border-radius: .8rem; */
+    margin-top: 11rem;
+}
+.project-container h2{
+  padding-top: 4rem;
+}
+.add-input input{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ outline: none;
+ padding-left: 2rem;
+ margin-bottom: 1rem;
+ background: transparent;
+ border-radius: 10px;
+ margin-left: -50rem;
+}
+.add-input{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ margin-left: 2.5rem;
+ border-radius: 10px;
+}
+.add-input button{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ border-radius: 8px;
+ cursor: pointer;
+ font-weight: 500;
+}
+.drop-down{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+ margin-left: 2.5rem;
+}
+.drop-down select{
+ padding: .6rem 1.2rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+
+}
+.drop-down input{
+ padding: .6rem 1.2rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+
+}
+@media (max-width:560px) {
+.add-input{
+ max-width: 100%;
+ margin: auto;
+}
+
+.input-controls{
+    max-width: 100%;
+}
+.add-input input{
+ font-size: 1.4rem;
+ margin:auto;
+}
+.add-input button{
+ font-size: 1.4rem;
+ padding: .5rem 1rem;
+ font-weight: 400
+}
+.add-input{
+ margin-top: 1rem;
+}
+}

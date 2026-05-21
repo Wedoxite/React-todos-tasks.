@@ -1,0 +1,83 @@
+/* .input-container{
+    max-width: 1024px;
+    margin: auto;
+    margin-top: 2rem;
+    margin-left: 20rem;
+    border-radius: .8rem;
+} */
+.add-input-1 input{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ outline: none;
+ padding-left: 2rem;
+ margin-bottom: 1rem;
+ background: transparent;
+ border-radius: 10px;
+ margin-left: -40rem;
+}
+.add-input-1{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ margin-left: 2.5rem;
+ border-radius: 10px;
+}
+.add-input-1 button{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ border-radius: 8px;
+ cursor: pointer;
+ font-weight: 500;
+}
+.drop-down{
+ padding: .6rem 1.2rem;
+ font-size: 1.8rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+ margin-left: 2.5rem;
+}
+.drop-down select{
+ padding: .6rem 1.2rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+
+}
+.drop-down input{
+ padding: .6rem 1.2rem;
+ background-color: white;
+ border: 1px solid rgba(207, 204, 204, 0.726);
+ border-radius: 10px;
+
+}
+
+@media (max-width:830px) {
+.add-input{
+ max-width: 100%;
+ margin: auto;
+}
+}
+@media (max-width:560px) {
+.add-input{
+ max-width: 100%;
+ margin: auto;
+}
+
+.input-controls{
+    max-width: 100%;
+    margin-bottom:2rem
+}
+.add-input-1 input{
+ font-size: 1.4rem;
+ margin:auto;
+}
+.add-input-1 button{
+ font-size: 1.4rem;
+ padding: .5rem 1rem;
+ font-weight: 400
+}
+.add-input-1{
+ margin-top: 1rem;
+}
+}
